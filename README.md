@@ -2,101 +2,102 @@
 
 **Senior Software Engineer | Full Stack | Software Architecture | AI-assisted Engineering**
 
-Projeto e construo sistemas full stack com limites claros, arquitetura pragmática e engenharia orientada a produção. Priorizo segurança, manutenibilidade e evidência que sustenta revisão técnica — não teatro de portfólio.
+Full-stack software engineer with **13+ years** building and evolving digital products and corporate systems — from business understanding through production delivery. I focus on clear boundaries, pragmatic architecture, and evidence that holds up in technical review.
 
-**Links:** [override.dev.br](https://override.dev.br) · [LinkedIn](https://www.linkedin.com/in/diego-override/) · [GitHub](https://github.com/diegooverride)
+**Primary site:** [diegooverride.github.io](https://diegooverride.github.io) · **LinkedIn:** [diego-override](https://www.linkedin.com/in/diego-override/) · **GitHub:** [diegooverride](https://github.com/diegooverride) · **Email:** [diego.override@gmail.com](mailto:diego.override@gmail.com)
 
----
-
-## Resumo de experiência
-
-Engenheiro de software sênior focado em entrega full stack e arquitetura de software. O dia a dia cobre superfícies de produto, APIs, armazenamento de dados e os detalhes operacionais que mantêm sistemas confiáveis — validação, higiene de secrets, caminhos de execução com Docker e documentação honesta.
-
-Uso engenharia assistida por IA como alavanca de produtividade e qualidade (exploração de design, revisão, automação). **Não** apresento trabalho com IA/agentes como tenure longa em produção; é uma prática ativa que estou aprofundando com projetos de showcase deliberados.
+<sub>Override Development ([override.dev.br](https://override.dev.br)) is a separate business surface — not this profile’s hiring channel.</sub>
 
 ---
 
-## Competências
+## Experience snapshot
 
-- Engenharia de produto full stack (web apps, APIs, integrações)
-- Arquitetura de software e limites modulares
-- Entrega com mentalidade de segurança (secrets, validação de entrada, menor privilégio)
-- Fundamentos de DevOps (Docker, instalações reproduzíveis, fluxos orientados a CI)
-- Comunicação técnica (documentação clara para audiências técnicas)
-- Fluxos de engenharia assistida por IA (ferramentas assistivas, sem claims inflados)
+Day-to-day work spans product surfaces, APIs, data stores, integrations, and the operational details that keep systems reliable — validation, secrets hygiene, reproducible run paths, and honest documentation.
+
+I use **AI-assisted engineering** as a productivity and quality lever (design exploration, review, automation). That is a **deepening practice**, not a claim of long production tenure in AI/agents.
+
+**Education:** Bachelor of Information Systems (BSI) — Centro Universitário Capital, 2009–2013.
 
 ---
 
-## Especialidades de engenharia
+## Competencies
 
-| Área | Foco |
+- Full-stack product engineering (web apps, APIs, integrations)
+- Software architecture and modular boundaries
+- Security-minded delivery (secrets, input validation, least privilege)
+- DevOps foundations (Docker, reproducible setups, CI-oriented workflows)
+- Clear technical communication for engineering audiences
+- AI-assisted engineering workflows (assistive tooling — no inflated claims)
+
+---
+
+## Engineering focus
+
+| Area | Focus |
 |---|---|
-| **Arquitetura** | Limites claros entre serviços/módulos, trade-offs pragmáticos, sistemas legíveis |
-| **Backend** | APIs Node.js / TypeScript, acesso a dados, validação, segurança operacional |
-| **Frontend** | UIs de produto em React / Next.js com UX intencional e estrutura manutenível |
-| **Plataforma** | Caminhos local/prod com Docker, disciplina de ambiente, higiene de segurança |
-| **Engenharia assistida por IA** | Uso de IA para acelerar design, implementação e revisão — com ownership humano das decisões |
+| **Architecture** | Clear service/module boundaries, pragmatic trade-offs, readable systems |
+| **Backend** | Node.js / TypeScript APIs, data access, validation, operational safety |
+| **Frontend** | Product UIs in React / Next.js with intentional UX and maintainable structure |
+| **Platform** | Local/prod paths with Docker, environment discipline, security hygiene |
+| **AI-assisted engineering** | Using AI to accelerate design, implementation, and review — with human ownership of decisions |
 
 ---
 
-## Stack por domínio
+## Stack by domain
 
-| Domínio | Tecnologias |
+| Domain | Technologies |
 |---|---|
-| **Linguagens** | TypeScript, JavaScript, C# / .NET, PHP, Python |
-| **Frontend** | React, Next.js |
-| **Backend** | Node.js, Express, NestJS, .NET |
-| **Dados** | PostgreSQL, MySQL, SQL Server, MongoDB |
-| **Ops** | Docker, Kubernetes (conhecimento prático) |
-| **Stacks anteriores / legado** | Laravel, CodeIgniter |
+| **Languages** | TypeScript, JavaScript, C# / .NET, PHP, Python |
+| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, NestJS, Express, .NET |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Cloud / Ops** | GCP, Docker, Nginx, Git, CI/CD |
+| **Earlier / legacy** | Laravel, CodeIgniter |
 
-As listas de stack refletem experiência de trabalho em projetos — não uma afirmação de profundidade igual em cada item.
-
----
-
-## Projetos em destaque
-
-### [override-site](https://github.com/diegooverride/override-site) — site profissional no ar
-
-- **Ao vivo:** [https://override.dev.br](https://override.dev.br)
-- Site profissional de marketing/contato da Override
-- Foco recente: hardening de segurança (secrets fora do tip, validação da API de contato, tratamento de erros mais seguro, documentação de execução)
-- Status: **produto no ar**; qualidade de engenharia (CI, testes, migração para TypeScript) segue como roadmap ativo
-
-### [event-driven-order-platform](https://github.com/diegooverride/event-driven-order-platform) — showcase MVP event-driven
-
-- Backend NestJS / TypeScript: criar pedido → outbox transacional → Kafka (Redpanda) → consumidor idempotente → retry + DLQ
-- Foco em confiabilidade no caminho crítico (dual-write, redelivery), com testes, CI e Docker Compose
-- Status: **MVP público** para portfólio/entrevista — não é SaaS de produção; limitações honestas no README do repositório (polling de outbox, retries in-process, `synchronize` de demo)
-
-### Construindo a seguir (roadmap — em construção, não publicado como pronto)
-
-Próximo showcase público deliberado (spec antes de repositório vazio):
-
-1. **ai-engineering-agents** — engenharia assistida por IA / agentes como ofício (tooling, evals, segurança), sem tenure inflada
-
-### Não é showcase de portfólio
-
-Os repositórios públicos `crm-*` são stubs / placeholders vazios. Eles **não** são trabalho de engenharia em destaque e não devem ser lidos como produtos concluídos.
+Stack lists reflect working experience across projects — not equal depth in every item.
 
 ---
 
-## Estudando atualmente
+## Featured engineering evidence
 
-- Padrões de sistemas event-driven e distribuídos
-- Agentes de engenharia assistida por IA (arquitetura, avaliação, segurança)
-- Design de SaaS multi-tenant e limites seguros de API
-- Observabilidade e práticas de readiness em produção
+Public repos used as **technical evidence** for interviews — honest status, no invented metrics.
+
+### [override-site](https://github.com/diegooverride/override-site)
+
+- Live marketing/contact site (business surface at [override.dev.br](https://override.dev.br))
+- Recent focus: security hardening (secrets off tip, contact API validation, safer errors, run docs)
+- Status: **live product**; engineering quality (CI, tests, TypeScript migration) remains an active roadmap
+
+### [event-driven-order-platform](https://github.com/diegooverride/event-driven-order-platform)
+
+- NestJS / TypeScript order flow: create → transactional outbox → Kafka (Redpanda) → idempotent consumer → retry + DLQ
+- Tests, CI, and Docker Compose for a reproducible critical path
+- Status: **public portfolio MVP** — not a production SaaS; limitations documented in the repo README
+
+### [ai-engineering-agents](https://github.com/diegooverride/ai-engineering-agents)
+
+- Specialized agents (architect / security / qa / reviewer / docs), tool registry, structured outputs, HITL approve/reject, prompt-injection gate
+- Unit, evals smoke, and HTTP integration tests; CI; Docker Compose
+- Status: **public portfolio MVP** for AI-assisted engineering craft — not a claim of years of AI production tenure
 
 ---
 
-## Contatos profissionais
+## Currently studying
 
-| Canal | Link |
+- Event-driven and distributed system patterns
+- AI-assisted engineering agents (architecture, evaluation, safety)
+- Multi-tenant SaaS design and safe API boundaries
+- Observability and production readiness practices
+
+---
+
+## Contact
+
+| Channel | Link |
 |---|---|
-| **Site** | [https://override.dev.br](https://override.dev.br) |
+| **Portfolio** | [diegooverride.github.io](https://diegooverride.github.io) |
 | **LinkedIn** | [linkedin.com/in/diego-override](https://www.linkedin.com/in/diego-override/) |
 | **GitHub** | [github.com/diegooverride](https://github.com/diegooverride) |
-| **E-mail** | [contato@override.dev.br](mailto:contato@override.dev.br) |
+| **Email** | [diego.override@gmail.com](mailto:diego.override@gmail.com) |
 
-Aberto a conversas sobre papéis sênior de full stack, arquitetura e engenharia assistida por IA.
+Open to conversations about senior full-stack, architecture, and AI-assisted engineering roles.
