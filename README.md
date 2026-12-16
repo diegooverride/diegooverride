@@ -1,91 +1,97 @@
-### Hello there 👋
+# Diego Fernandes de Oliveira
 
-<!--
-**diegooverride/diegooverride** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer | Full Stack | Software Architecture | AI-assisted Engineering**
 
-Here are some ideas to get you started:
+I design and build full-stack systems with clear boundaries, pragmatic architecture, and production-minded engineering. I care about security, maintainability, and evidence that holds up in technical review — not portfolio theater.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Links:** [override.dev.br](https://override.dev.br) · [LinkedIn](https://www.linkedin.com/in/diego-override/) · [GitHub](https://github.com/diegooverride)
 
-| <a href="https://github.com/diegooverride/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=diegooverride&show_icons=true&include_all_commits=true&theme=dracula&hide_border=true" alt="Anurag's github stats" /></a> | <a href="https://github.com/diegooverride/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegooverride&layout=compact&theme=dracula&hide_border=true" /></a> |
-| ------------- | ------------- |
+---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+## Experience summary
 
-### Contatos:
-<div>
-<!--
-<a href="https://www.youtube.com/seu-canal-youtube-aqui" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-<a href="https://instagram.com/seu-usuário-instagram-aqui" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="https://www.twitch.tv/seu-usuário-aqui" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
--->
-<a href = "mailto:contato@diego.override"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/diego-fernandes-de-oliveira-967801a1" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div>
+Senior software engineer focused on full-stack delivery and software architecture. Day-to-day work spans product surfaces, APIs, data stores, and the operational details that keep systems reliable — validation, secrets hygiene, Dockerized run paths, and honest documentation.
 
-### Ferramentas e Tecnologias
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
-</p>
+I use AI-assisted engineering as a productivity and quality lever (design exploration, review, automation). I do **not** present AI/agent work as long-standing production tenure; it is an active practice I am deepening with deliberate showcase projects.
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain-wordmark.svg" width="40" height="40"/> 
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" width="40" height="40"/>  
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="40" height="40"/>
-</p>
+---
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40"/>
-</p>       
+## Competencies
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain-wordmark.svg" width="40" height="40"/>          
-</p>
+- Full-stack product engineering (web apps, APIs, integrations)
+- Software architecture and modular boundaries
+- Security-minded delivery (secrets handling, input validation, least privilege)
+- DevOps fundamentals (Docker, reproducible installs, CI-oriented workflows)
+- Technical communication (English documentation for international audiences)
+- AI-assisted engineering workflows (assistive tooling, not inflated claims)
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>  
-</p>
+---
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>   
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" width="40" height="40"/>
-          
-</p>
+## Engineering specialties
 
-<p>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain-wordmark.svg" width="40" height="40"/>
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" width="40" height="40"/>
-          
-</p>
+| Area | Focus |
+|---|---|
+| **Architecture** | Clear service/module boundaries, pragmatic trade-offs, readable systems |
+| **Backend** | Node.js / TypeScript APIs, data access, validation, operational safety |
+| **Frontend** | React / Next.js product UIs with intentional UX and maintainable structure |
+| **Platform** | Docker-based local/prod paths, environment discipline, security hygiene |
+| **AI-assisted engineering** | Using AI to accelerate design, implementation, and review — with human ownership of decisions |
+
+---
+
+## Stack by domain
+
+| Domain | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, C# / .NET, PHP, Python |
+| **Frontend** | React, Next.js |
+| **Backend** | Node.js, Express, NestJS, .NET |
+| **Data** | PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Ops** | Docker, Kubernetes (working knowledge) |
+| **Legacy / prior stacks** | Laravel, CodeIgniter |
+
+Stack lists reflect working experience across projects — not a claim of equal depth in every item.
+
+---
+
+## Featured projects
+
+### [override-site](https://github.com/diegooverride/override-site) — live professional site
+
+- **Live:** [https://override.dev.br](https://override.dev.br)
+- Professional marketing/contact site for Override
+- Recent focus: security hardening (secrets out of the tip, contact API validation, safer error handling, English run documentation)
+- Status: **live product**; engineering quality (CI, tests, TypeScript migration) continues as an active roadmap
+
+### Building next (roadmap — not published as done)
+
+Deliberate public showcase work planned next (specs before empty repos):
+
+1. **event-driven-order-platform** — event-driven backend architecture
+2. **ai-engineering-agents** — AI-assisted engineering / agents as craft (tooling, evals, safety), not inflated tenure
+
+### Not portfolio showcase
+
+Public `crm-*` repositories are empty stubs / placeholders. They are **not** featured engineering work and should not be read as completed products.
+
+---
+
+## Currently studying
+
+- Event-driven and distributed system patterns
+- AI-assisted engineering agents (architecture, evaluation, safety)
+- Multi-tenant SaaS design and secure API boundaries
+- Observability and production readiness practices
+
+---
+
+## Professional contacts
+
+| Channel | Link |
+|---|---|
+| **Website** | [https://override.dev.br](https://override.dev.br) |
+| **LinkedIn** | [linkedin.com/in/diego-override](https://www.linkedin.com/in/diego-override/) |
+| **GitHub** | [github.com/diegooverride](https://github.com/diegooverride) |
+| **Email** | [contato@override.dev.br](mailto:contato@override.dev.br) |
+
+Open to conversations about senior full-stack, architecture, and AI-assisted engineering roles.
