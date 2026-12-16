@@ -2,96 +2,96 @@
 
 **Senior Software Engineer | Full Stack | Software Architecture | AI-assisted Engineering**
 
-I design and build full-stack systems with clear boundaries, pragmatic architecture, and production-minded engineering. I care about security, maintainability, and evidence that holds up in technical review — not portfolio theater.
+Projeto e construo sistemas full stack com limites claros, arquitetura pragmática e engenharia orientada a produção. Priorizo segurança, manutenibilidade e evidência que sustenta revisão técnica — não teatro de portfólio.
 
 **Links:** [override.dev.br](https://override.dev.br) · [LinkedIn](https://www.linkedin.com/in/diego-override/) · [GitHub](https://github.com/diegooverride)
 
 ---
 
-## Experience summary
+## Resumo de experiência
 
-Senior software engineer focused on full-stack delivery and software architecture. Day-to-day work spans product surfaces, APIs, data stores, and the operational details that keep systems reliable — validation, secrets hygiene, Dockerized run paths, and honest documentation.
+Engenheiro de software sênior focado em entrega full stack e arquitetura de software. O dia a dia cobre superfícies de produto, APIs, armazenamento de dados e os detalhes operacionais que mantêm sistemas confiáveis — validação, higiene de secrets, caminhos de execução com Docker e documentação honesta.
 
-I use AI-assisted engineering as a productivity and quality lever (design exploration, review, automation). I do **not** present AI/agent work as long-standing production tenure; it is an active practice I am deepening with deliberate showcase projects.
-
----
-
-## Competencies
-
-- Full-stack product engineering (web apps, APIs, integrations)
-- Software architecture and modular boundaries
-- Security-minded delivery (secrets handling, input validation, least privilege)
-- DevOps fundamentals (Docker, reproducible installs, CI-oriented workflows)
-- Technical communication (English documentation for international audiences)
-- AI-assisted engineering workflows (assistive tooling, not inflated claims)
+Uso engenharia assistida por IA como alavanca de produtividade e qualidade (exploração de design, revisão, automação). **Não** apresento trabalho com IA/agentes como tenure longa em produção; é uma prática ativa que estou aprofundando com projetos de showcase deliberados.
 
 ---
 
-## Engineering specialties
+## Competências
 
-| Area | Focus |
+- Engenharia de produto full stack (web apps, APIs, integrações)
+- Arquitetura de software e limites modulares
+- Entrega com mentalidade de segurança (secrets, validação de entrada, menor privilégio)
+- Fundamentos de DevOps (Docker, instalações reproduzíveis, fluxos orientados a CI)
+- Comunicação técnica (documentação clara para audiências técnicas)
+- Fluxos de engenharia assistida por IA (ferramentas assistivas, sem claims inflados)
+
+---
+
+## Especialidades de engenharia
+
+| Área | Foco |
 |---|---|
-| **Architecture** | Clear service/module boundaries, pragmatic trade-offs, readable systems |
-| **Backend** | Node.js / TypeScript APIs, data access, validation, operational safety |
-| **Frontend** | React / Next.js product UIs with intentional UX and maintainable structure |
-| **Platform** | Docker-based local/prod paths, environment discipline, security hygiene |
-| **AI-assisted engineering** | Using AI to accelerate design, implementation, and review — with human ownership of decisions |
+| **Arquitetura** | Limites claros entre serviços/módulos, trade-offs pragmáticos, sistemas legíveis |
+| **Backend** | APIs Node.js / TypeScript, acesso a dados, validação, segurança operacional |
+| **Frontend** | UIs de produto em React / Next.js com UX intencional e estrutura manutenível |
+| **Plataforma** | Caminhos local/prod com Docker, disciplina de ambiente, higiene de segurança |
+| **Engenharia assistida por IA** | Uso de IA para acelerar design, implementação e revisão — com ownership humano das decisões |
 
 ---
 
-## Stack by domain
+## Stack por domínio
 
-| Domain | Technologies |
+| Domínio | Tecnologias |
 |---|---|
-| **Languages** | TypeScript, JavaScript, C# / .NET, PHP, Python |
+| **Linguagens** | TypeScript, JavaScript, C# / .NET, PHP, Python |
 | **Frontend** | React, Next.js |
 | **Backend** | Node.js, Express, NestJS, .NET |
-| **Data** | PostgreSQL, MySQL, SQL Server, MongoDB |
-| **Ops** | Docker, Kubernetes (working knowledge) |
-| **Legacy / prior stacks** | Laravel, CodeIgniter |
+| **Dados** | PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Ops** | Docker, Kubernetes (conhecimento prático) |
+| **Stacks anteriores / legado** | Laravel, CodeIgniter |
 
-Stack lists reflect working experience across projects — not a claim of equal depth in every item.
-
----
-
-## Featured projects
-
-### [override-site](https://github.com/diegooverride/override-site) — live professional site
-
-- **Live:** [https://override.dev.br](https://override.dev.br)
-- Professional marketing/contact site for Override
-- Recent focus: security hardening (secrets out of the tip, contact API validation, safer error handling, English run documentation)
-- Status: **live product**; engineering quality (CI, tests, TypeScript migration) continues as an active roadmap
-
-### Building next (roadmap — not published as done)
-
-Deliberate public showcase work planned next (specs before empty repos):
-
-1. **event-driven-order-platform** — event-driven backend architecture
-2. **ai-engineering-agents** — AI-assisted engineering / agents as craft (tooling, evals, safety), not inflated tenure
-
-### Not portfolio showcase
-
-Public `crm-*` repositories are empty stubs / placeholders. They are **not** featured engineering work and should not be read as completed products.
+As listas de stack refletem experiência de trabalho em projetos — não uma afirmação de profundidade igual em cada item.
 
 ---
 
-## Currently studying
+## Projetos em destaque
 
-- Event-driven and distributed system patterns
-- AI-assisted engineering agents (architecture, evaluation, safety)
-- Multi-tenant SaaS design and secure API boundaries
-- Observability and production readiness practices
+### [override-site](https://github.com/diegooverride/override-site) — site profissional no ar
+
+- **Ao vivo:** [https://override.dev.br](https://override.dev.br)
+- Site profissional de marketing/contato da Override
+- Foco recente: hardening de segurança (secrets fora do tip, validação da API de contato, tratamento de erros mais seguro, documentação de execução)
+- Status: **produto no ar**; qualidade de engenharia (CI, testes, migração para TypeScript) segue como roadmap ativo
+
+### Construindo a seguir (roadmap — em construção, não publicado como pronto)
+
+Showcase público deliberado planejado a seguir (specs antes de repositórios vazios):
+
+1. **event-driven-order-platform** — arquitetura de backend orientada a eventos
+2. **ai-engineering-agents** — engenharia assistida por IA / agentes como ofício (tooling, evals, segurança), sem tenure inflada
+
+### Não é showcase de portfólio
+
+Os repositórios públicos `crm-*` são stubs / placeholders vazios. Eles **não** são trabalho de engenharia em destaque e não devem ser lidos como produtos concluídos.
 
 ---
 
-## Professional contacts
+## Estudando atualmente
 
-| Channel | Link |
+- Padrões de sistemas event-driven e distribuídos
+- Agentes de engenharia assistida por IA (arquitetura, avaliação, segurança)
+- Design de SaaS multi-tenant e limites seguros de API
+- Observabilidade e práticas de readiness em produção
+
+---
+
+## Contatos profissionais
+
+| Canal | Link |
 |---|---|
-| **Website** | [https://override.dev.br](https://override.dev.br) |
+| **Site** | [https://override.dev.br](https://override.dev.br) |
 | **LinkedIn** | [linkedin.com/in/diego-override](https://www.linkedin.com/in/diego-override/) |
 | **GitHub** | [github.com/diegooverride](https://github.com/diegooverride) |
-| **Email** | [contato@override.dev.br](mailto:contato@override.dev.br) |
+| **E-mail** | [contato@override.dev.br](mailto:contato@override.dev.br) |
 
-Open to conversations about senior full-stack, architecture, and AI-assisted engineering roles.
+Aberto a conversas sobre papéis sênior de full stack, arquitetura e engenharia assistida por IA.
