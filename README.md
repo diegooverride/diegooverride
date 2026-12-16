@@ -63,12 +63,17 @@ As listas de stack refletem experiência de trabalho em projetos — não uma af
 - Foco recente: hardening de segurança (secrets fora do tip, validação da API de contato, tratamento de erros mais seguro, documentação de execução)
 - Status: **produto no ar**; qualidade de engenharia (CI, testes, migração para TypeScript) segue como roadmap ativo
 
+### [event-driven-order-platform](https://github.com/diegooverride/event-driven-order-platform) — showcase MVP event-driven
+
+- Backend NestJS / TypeScript: criar pedido → outbox transacional → Kafka (Redpanda) → consumidor idempotente → retry + DLQ
+- Foco em confiabilidade no caminho crítico (dual-write, redelivery), com testes, CI e Docker Compose
+- Status: **MVP público** para portfólio/entrevista — não é SaaS de produção; limitações honestas no README do repositório (polling de outbox, retries in-process, `synchronize` de demo)
+
 ### Construindo a seguir (roadmap — em construção, não publicado como pronto)
 
-Showcase público deliberado planejado a seguir (specs antes de repositórios vazios):
+Próximo showcase público deliberado (spec antes de repositório vazio):
 
-1. **event-driven-order-platform** — arquitetura de backend orientada a eventos
-2. **ai-engineering-agents** — engenharia assistida por IA / agentes como ofício (tooling, evals, segurança), sem tenure inflada
+1. **ai-engineering-agents** — engenharia assistida por IA / agentes como ofício (tooling, evals, segurança), sem tenure inflada
 
 ### Não é showcase de portfólio
 
