@@ -8,13 +8,15 @@ Engenheiro de software full stack com **mais de 13 anos** construindo e evoluind
 
 <sub>Override Development ([override.dev.br](https://override.dev.br)) é uma superfície de negócio separada — não é o canal de contratação deste perfil.</sub>
 
+**Evidência em destaque:** [event-driven-order-platform](https://github.com/diegooverride/event-driven-order-platform) · [ai-engineering-agents](https://github.com/diegooverride/ai-engineering-agents)
+
 ---
 
 ## Panorama da experiência
 
 O dia a dia cobre superfícies de produto, APIs, dados, integrações e os detalhes operacionais que mantêm sistemas confiáveis — validação, higiene de secrets, caminhos de execução reproduzíveis e documentação honesta.
 
-Uso **AI-assisted engineering** como alavanca de produtividade e qualidade (exploração de design, revisão, automação). Isso é uma **prática em aprofundamento**, não uma afirmação de longa tenure em produção com IA/agentes.
+Uso **AI-assisted engineering** como alavanca de produtividade e qualidade (exploração de design, revisão, automação) — prática em aprofundamento, com ownership humano das decisões.
 
 **Formação:** Bacharelado em Sistemas de Informação (BSI) — Centro Universitário Capital, 2009–2013.
 
@@ -27,7 +29,7 @@ Uso **AI-assisted engineering** como alavanca de produtividade e qualidade (expl
 - Entrega com mentalidade de segurança (secrets, validação de entrada, least privilege)
 - Fundamentos de DevOps (Docker, setups reproduzíveis, fluxos orientados a CI)
 - Comunicação técnica clara para audiências de engenharia
-- Fluxos de AI-assisted engineering (ferramentas assistivas — sem claims inflados)
+- Fluxos de AI-assisted engineering (ferramentas assistivas)
 
 ---
 
@@ -54,31 +56,25 @@ Uso **AI-assisted engineering** como alavanca de produtividade e qualidade (expl
 | **Cloud / Ops** | GCP, Docker, Nginx, Git, CI/CD |
 | **Earlier / legacy** | Laravel, CodeIgniter |
 
-As listas de stack refletem experiência prática em projetos — não profundidade igual em cada item.
+As listas de stack refletem experiência prática em projetos; a profundidade varia por item.
 
 ---
 
 ## Evidência técnica em destaque
 
-Repositórios públicos usados como **evidência técnica** para entrevistas — status honesto, sem métricas inventadas.
-
-### [override-site](https://github.com/diegooverride/override-site)
-
-- Site de marketing/contato no ar (superfície de negócio em [override.dev.br](https://override.dev.br))
-- Foco recente: endurecimento de segurança (secrets fora do tip, validação da API de contato, erros mais seguros, docs de execução)
-- Status: **produto no ar**; qualidade de engenharia (CI, testes, migração TypeScript) permanece roadmap ativo
+Repositórios públicos usados como evidência técnica em entrevistas.
 
 ### [event-driven-order-platform](https://github.com/diegooverride/event-driven-order-platform)
 
 - Fluxo de pedidos em NestJS / TypeScript: create → transactional outbox → Kafka (Redpanda) → consumer idempotente → retry + DLQ
 - Testes, CI e Docker Compose para um critical path reproduzível
-- Status: **MVP de portfólio público** — não é um SaaS em produção; limitações documentadas no README do repositório
+- Status: **MVP de portfólio** — limitações documentadas no README do repositório
 
 ### [ai-engineering-agents](https://github.com/diegooverride/ai-engineering-agents)
 
 - Agentes especializados (architect / security / qa / reviewer / docs), tool registry, structured outputs, HITL approve/reject, gate de prompt-injection
 - Testes unitários, smoke de evals e integração HTTP; CI; Docker Compose
-- Status: **MVP de portfólio público** de craft em AI-assisted engineering — sem claim de anos de tenure em produção com IA
+- Status: **MVP de portfólio** de craft em AI-assisted engineering
 
 ---
 
